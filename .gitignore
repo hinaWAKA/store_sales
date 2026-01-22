@@ -1,0 +1,13 @@
+# raw data (do not track)
+data/raw/*
+!data/raw/.gitkeep
+
+# notebooks
+.ipynb_checkpoints/
+
+# python cache
+__pycache__/
+*.pyc
+
+# processed data
+data/processed/
